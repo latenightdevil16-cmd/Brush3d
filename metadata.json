@@ -1,0 +1,6 @@
+{
+  "name": "Gemini Companion",
+  "description": "An intelligent, offline-first task-planning sidekick and brainstorming notebook powered by Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
